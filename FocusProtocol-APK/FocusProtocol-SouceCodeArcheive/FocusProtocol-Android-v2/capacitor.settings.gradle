@@ -1,0 +1,4 @@
+// Capacitor library is bundled in the capacitor-android folder
+include ':capacitor-android'
+project(':capacitor-android').projectDir = new File('capacitor-android')
+
